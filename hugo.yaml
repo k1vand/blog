@@ -1,3 +1,21 @@
-baseURL: https://example.org/
-languageCode: en-us
-title: My New Hugo Site
+baseURL: https://kivand.xyz
+languageCode: rus
+title: Безосновность
+theme: shibui
+
+menus:
+  main:
+    - name: Домашний
+      pageRef: /
+      weight: 10
+    - name: Посты
+      pageRef: /posts
+      weight: 20
+    - name: Че кого
+      pageRef: /about
+      weight: 30
+params:
+  author:
+    - name: kivand
+      email: "kirill.ivanin00@yandex.ru" 
+
