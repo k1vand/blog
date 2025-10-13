@@ -1,5 +1,6 @@
 ---
-title: "Shibui (渋い)"
+title: "Main"
+draft: false
 ---
 
 ## Главная

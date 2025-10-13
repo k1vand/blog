@@ -1,6 +1,6 @@
 ---
 date: '2025-10-13T23:34:13+03:00'
-draft: true
+draft: false
 title: 'О чем'
 ---
 
