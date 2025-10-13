@@ -5,15 +5,12 @@ theme: shibui
 
 menus:
   main:
-    - name: Домашний
-      pageRef: /
-      weight: 10
     - name: Посты
-      pageRef: /posts
+      pageRef: /posts/
+      weight: 10
+    - name: О чем
+      pageRef: /about/
       weight: 20
-    - name: Че кого
-      pageRef: /about
-      weight: 30
 params:
   author:
     - name: kivand
