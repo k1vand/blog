@@ -8,9 +8,6 @@ menus:
     - name: Посты
       pageRef: /posts/
       weight: 10
-    - name: О чем
-      pageRef: /about/
-      weight: 20
 params:
   author:
     - name: kivand
