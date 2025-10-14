@@ -1,0 +1,3 @@
+{{ if and (not (eq .Unix 0)) (not .IsZero) }}
+  <time datetime="{{ .Format "2006-01-02" }}">{{ .Format "2006-01-02" }}&nbsp;</time>
+{{ end }}
