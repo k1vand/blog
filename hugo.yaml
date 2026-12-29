@@ -1,5 +1,5 @@
 baseURL: https://kivand.github.io
-languageCode: rus
+locale: ru-RU
 title: Безосновность
 theme: shibui
 
