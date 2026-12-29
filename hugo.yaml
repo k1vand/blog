@@ -1,4 +1,4 @@
-baseURL: https://kivand.xyz
+baseURL: https://kivand.github.io
 languageCode: rus
 title: Безосновность
 theme: shibui
@@ -13,3 +13,6 @@ params:
     - name: kivand
       email: "kirill.ivanin00@yandex.ru" 
 
+caches:
+  images:
+    dir: :cacheDir/images
